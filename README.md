@@ -4,12 +4,8 @@ An end-to-end quantitative risk benchmarking and business intelligence project e
 
 Using Python for data auditing, peer-relative risk modeling, and composite scoring, paired with an interactive Power BI executive dashboard, this project quantifies sector-level concentration risk, market volatility (beta), and capital exposure to support corporate decarbonization and portfolio risk decisions.
 
----
-
-## 📊 Executive Dashboard Preview
-![Power BI Executive Dashboard](dashboard_preview.png)
-
----
+--
+--
 
 ## 🎯 Key Business Findings
 * High-Risk Capital Concentration: Quantified $1,594.09B in market capitalization exposed to Tier 1: High Transition Risk across capital-intensive sectors.
