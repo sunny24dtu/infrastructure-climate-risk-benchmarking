@@ -1,0 +1,134 @@
+Symbol,Full Name,GICS Sector,GICS Sub-Industry,environmentScore,socialScore,governanceScore,totalEsg,highestControversy,percentile,ratingYear,ratingMonth,marketCap,beta,overallRisk,Climate_Risk_Tier,Env_vs_Peer_Avg,Peer_Status,Advisory_Priority_Score,MarketCap_Billions
+AAL,American Airlines Group,Industrials,Passenger Airlines,9.94,11.65,4.76,26.35,2,54.48,2023,9,7335383552,1.433,10,Tier 2: Moderate Transition Risk,-0.47,Outperforming Peers,40.7,7.34
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,2.8,5.54,5.49,13.82,1,8.36,2023,9,1.13942E+11,0.802,2,Tier 3: Climate Leader,-0.21,Outperforming Peers,16.6,113.94
+AEE,Ameren,Utilities,Multi-Utilities,12.85,9.07,5.25,27.17,2,57.57,2023,9,22804828160,0.458,7,Tier 2: Moderate Transition Risk,1.31,Lagging Peers,40.5,22.8
+AEP,American Electric Power,Utilities,Electric Utilities,12.66,8.1,5.38,26.14,2,53.69,2023,9,55846035456,0.533,2,Tier 2: Moderate Transition Risk,1.15,Lagging Peers,40.6,55.85
+AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,13.26,8.18,5.26,26.69,2,55.64,2023,9,13678178304,1.062,4,Tier 2: Moderate Transition Risk,-1.77,Outperforming Peers,45.1,13.68
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,15.39,4.85,6.33,26.57,2,55.2,2023,9,10556814336,1.543,7,Tier 1: High Transition Risk,2.57,Lagging Peers,52.3,10.56
+ALLE,Allegion,Industrials,Building Products,10.9,5.84,5.04,21.78,0,35.28,2023,9,12491554816,1.123,6,Tier 2: Moderate Transition Risk,3.57,Lagging Peers,28.7,12.49
+AME,Ametek,Industrials,Electrical Components & Equipment,8.65,8.51,6.73,23.9,1,44.04,2023,9,39030026240,1.173,8,Tier 2: Moderate Transition Risk,1.59,Lagging Peers,30.5,39.03
+AOS,A. O. Smith,Industrials,Building Products,7.15,11.87,6.42,25.44,1,50.86,2023,9,11915595776,1.147,10,Tier 3: Climate Leader,-0.18,Outperforming Peers,27.4,11.92
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,21.98,8.88,7.96,38.81,2,82.83,2021,3,9340100608,3.243,9,Tier 1: High Transition Risk,1.81,Lagging Peers,76,9.34
+APD,Air Products,Materials,Industrial Gases,7.42,1.5,3.35,12.26,1,5.41,2023,9,64722276352,0.828,7,Tier 3: Climate Leader,0,Lagging Peers,26,64.72
+ATO,Atmos Energy,Utilities,Gas Utilities,14.83,13.42,6.36,34.61,2,82.5,2023,9,21445437440,0.67,8,Tier 2: Moderate Transition Risk,0,Lagging Peers,45.8,21.45
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,11.42,0.95,3.71,16.07,1,14.23,2023,9,17797928960,0.895,7,Tier 2: Moderate Transition Risk,-2.09,Outperforming Peers,34.4,17.8
+AWK,American Water Works,Utilities,Water Utilities,9.04,7.58,5,21.62,1,34.43,2023,9,29209964544,0.691,2,Tier 2: Moderate Transition Risk,0,Lagging Peers,28.4,29.21
+BA,Boeing,Industrials,Aerospace & Defense,8.84,22.48,8.29,39.6,4,91.3,2023,9,96371113984,1.575,9,Tier 2: Moderate Transition Risk,-1.32,Outperforming Peers,51.4,96.37
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",7.6,0.76,3.74,12.1,2,5.17,2023,9,20405639168,0.878,8,Tier 3: Climate Leader,0,Lagging Peers,32.6,20.41
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,4.19,7.5,4.94,16.63,2,16.04,2023,9,24700252160,1.059,3,Tier 3: Climate Leader,0,Lagging Peers,26.9,24.7
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,10.43,17.69,8.06,36.17,4,86.38,2023,9,1.71504E+11,1.089,6,Tier 2: Moderate Transition Risk,2.99,Lagging Peers,51.6,171.5
+CE,Celanese,Materials,Specialty Chemicals,14.7,5.86,5.57,26.13,2,53.65,2023,9,13741040640,1.294,5,Tier 2: Moderate Transition Risk,1.88,Lagging Peers,49.4,13.74
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,16.19,7.73,5.42,29.33,1,66.33,2023,9,14698166272,0.946,2,Tier 1: High Transition Risk,1.39,Lagging Peers,44.2,14.7
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,4.73,9.29,5.3,19.32,1,25.57,2023,9,11764709376,0.825,9,Tier 3: Climate Leader,0.05,Lagging Peers,20.6,11.76
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,5.62,7.74,5.94,19.3,2,25.47,2023,9,41332305920,0.975,6,Tier 3: Climate Leader,-1.82,Outperforming Peers,29.3,41.33
+CMS,CMS Energy,Utilities,Multi-Utilities,9.61,6.84,5.24,21.7,2,34.89,2023,9,21054464000,0.403,1,Tier 2: Moderate Transition Risk,-1.93,Outperforming Peers,33.7,21.05
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,12.92,10.67,5.14,28.73,2,64.04,2023,9,18456739840,0.913,4,Tier 2: Moderate Transition Risk,1.38,Lagging Peers,43.5,18.46
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,17.57,8.07,8.28,33.91,2,80.76,2023,9,1.25752E+11,1.228,5,Tier 1: High Transition Risk,-2.6,Outperforming Peers,54.7,125.75
+CPRT,Copart,Industrials,Diversified Support Services,1.48,8.96,5.59,16.03,1,14.11,2023,9,48807755776,1.271,9,Tier 3: Climate Leader,-1.15,Outperforming Peers,16.8,48.81
+CSX,CSX Corporation,Industrials,Rail Transportation,7.04,10.03,4.84,21.91,2,35.73,2023,9,66052870144,1.189,4,Tier 3: Climate Leader,-0.41,Outperforming Peers,33.4,66.05
+CTAS,Cintas,Industrials,Diversified Support Services,3.03,9.17,5.88,18.08,2,20.74,2023,9,82610397184,1.312,8,Tier 3: Climate Leader,0.4,Lagging Peers,26.2,82.61
+CTRA,Coterra,Energy,Oil & Gas Exploration & Production,20.26,8.34,7.47,36.07,2,86.16,2023,9,17010694144,0.199,6,Tier 1: High Transition Risk,0.09,Lagging Peers,53.8,17.01
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,17.01,9.18,10.42,36.6,3,87.22,2023,9,2.60253E+11,1.08,1,Tier 1: High Transition Risk,-2.67,Outperforming Peers,58.7,260.25
+D,Dominion Energy,Utilities,Multi-Utilities,11.94,8.84,5.62,26.4,2,54.6,2023,9,49103040512,0.602,2,Tier 2: Moderate Transition Risk,0.4,Lagging Peers,39.6,49.1
+DAL,Delta Air Lines,Industrials,Passenger Airlines,9.88,14.57,5.8,30.26,2,69.9,2023,9,30128158720,1.349,4,Tier 2: Moderate Transition Risk,-0.53,Outperforming Peers,40.1,30.13
+DD,DuPont,Materials,Specialty Chemicals,14.66,7.99,5.94,28.6,3,63.49,2023,9,34593636352,1.325,8,Tier 2: Moderate Transition Risk,1.84,Lagging Peers,55.5,34.59
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,2.67,10.79,6.49,19.95,2,27.77,2023,9,1.0886E+11,0.929,7,Tier 3: Climate Leader,0,Lagging Peers,23.1,108.86
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,7.98,12.48,5.42,25.88,1,52.67,2023,9,25890215936,1.218,4,Tier 3: Climate Leader,0.2,Lagging Peers,29.5,25.89
+DTE,DTE Energy,Utilities,Multi-Utilities,15.03,10.04,4.73,29.8,2,68.08,2023,9,26159034368,0.676,6,Tier 1: High Transition Risk,3.49,Lagging Peers,46.3,26.16
+DUK,Duke Energy,Utilities,Electric Utilities,11.52,10.68,4.81,27.01,2,56.89,2023,9,90888200192,0.457,2,Tier 2: Moderate Transition Risk,0.01,Lagging Peers,37.9,90.89
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,17.67,8.56,7.53,33.76,2,80.43,2023,9,25336051712,2.069,2,Tier 1: High Transition Risk,-2.5,Outperforming Peers,60.1,25.34
+ECL,Ecolab,Materials,Specialty Chemicals,8.54,6.05,5.27,19.86,2,27.49,2023,9,72044814336,1.136,4,Tier 2: Moderate Transition Risk,-4.28,Outperforming Peers,36.1,72.04
+ED,Consolidated Edison,Utilities,Multi-Utilities,6.86,10.86,6.08,23.81,3,43.66,2023,9,36293570560,0.348,5,Tier 3: Climate Leader,-4.68,Outperforming Peers,33.9,36.29
+EFX,Equifax,Industrials,Research & Consulting Services,0.08,16.3,6.78,23.16,3,40.91,2023,9,37629485056,1.583,6,Tier 3: Climate Leader,0.02,Lagging Peers,27.9,37.63
+EIX,Edison International,Utilities,Electric Utilities,10.98,11.42,5.11,27.51,3,59.05,2023,9,33307713536,0.921,1,Tier 2: Moderate Transition Risk,-0.53,Outperforming Peers,45.7,33.31
+EMN,Eastman Chemical Company,Materials,Specialty Chemicals,12.84,5.85,6.59,25.27,2,50.1,2023,9,12378979328,1.45,7,Tier 2: Moderate Transition Risk,0.02,Lagging Peers,46.6,12.38
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,8.77,13.05,6.55,28.36,1,62.49,2023,9,59430801408,1.293,8,Tier 2: Moderate Transition Risk,1.71,Lagging Peers,31.5,59.43
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,20.16,6.67,7.33,34.16,1,81.36,2023,9,70045835264,1.288,2,Tier 1: High Transition Risk,-0.01,Outperforming Peers,54.3,70.05
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,17.66,10.08,7.95,35.69,1,85.01,2023,9,19929661440,1.062,4,Tier 1: High Transition Risk,-2.51,Outperforming Peers,47.9,19.93
+ES,Eversource,Utilities,Electric Utilities,4.67,8.56,5.39,18.62,2,22.76,2023,9,24445104128,0.618,8,Tier 3: Climate Leader,-6.84,Outperforming Peers,25.2,24.45
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,5.46,6.76,5.72,17.94,1,20.26,2023,9,1.241E+11,1.007,3,Tier 3: Climate Leader,-1.6,Outperforming Peers,23.1,124.1
+ETR,Entergy,Utilities,Electric Utilities,14.04,7.3,5.32,26.67,2,55.54,2023,9,27601307648,0.723,3,Tier 2: Moderate Transition Risk,2.53,Lagging Peers,44.6,27.6
+EXC,Exelon,Utilities,Electric Utilities,7.38,9.05,6.44,22.86,3,39.46,2023,9,40450048000,0.601,1,Tier 3: Climate Leader,-4.13,Outperforming Peers,36.5,40.45
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,4.15,7.56,4.84,16.56,2,15.79,2023,9,17457532928,0.958,8,Tier 3: Climate Leader,-0.53,Outperforming Peers,26.2,17.46
+FAST,Fastenal,Industrials,Trading Companies & Distributors,9.28,8.29,7.1,24.67,2,47.51,2023,9,40423079936,0.996,3,Tier 2: Moderate Transition Risk,1.98,Lagging Peers,36.7,40.42
+FCX,Freeport-McMoRan,Materials,Copper,15.26,9.96,6.4,31.61,4,74.44,2023,9,61971775488,1.891,3,Tier 1: High Transition Risk,0,Lagging Peers,66.2,61.97
+FDX,FedEx,Industrials,Air Freight & Logistics,5.66,8.42,5.61,19.68,2,26.83,2023,9,72837300224,1.185,7,Tier 3: Climate Leader,0.98,Lagging Peers,30.6,72.84
+FE,FirstEnergy,Utilities,Electric Utilities,10.77,8.99,5.79,25.56,3,51.31,2023,9,25536411648,0.489,7,Tier 2: Moderate Transition Risk,-0.74,Outperforming Peers,42.6,25.54
+FMC,FMC Corporation,Materials,Fertilizers & Agricultural Chemicals,14.35,8.92,7.46,30.73,1,71.55,2023,9,7908886016,0.855,7,Tier 2: Moderate Transition Risk,-0.45,Outperforming Peers,40,7.91
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,16.09,13.97,4.7,34.76,1,82.8,2023,9,26181060608,1.161,6,Tier 1: High Transition Risk,8.31,Lagging Peers,45.4,26.18
+GD,General Dynamics,Industrials,Aerospace & Defense,9.37,18.9,6.93,35.19,3,83.88,2023,9,84507975680,0.607,2,Tier 2: Moderate Transition Risk,-0.79,Outperforming Peers,40.5,84.51
+GE,GE Aerospace,Industrials,Aerospace & Defense,14.24,15.41,10.9,40.55,3,92.22,2023,9,1.95534E+11,1.179,4,Tier 2: Moderate Transition Risk,4.08,Lagging Peers,53.8,195.53
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,4.54,5.55,5.91,16,2,14.01,2023,9,49508282368,1.159,5,Tier 3: Climate Leader,-3.24,Outperforming Peers,28.2,49.51
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,9.79,8.9,6.94,25.63,2,51.73,2023,9,25866889216,1.906,4,Tier 2: Moderate Transition Risk,0.86,Lagging Peers,43.4,25.87
+HES,Hess Corporation,Energy,Integrated Oil & Gas,18.93,7.2,6.98,33.11,2,78.79,2023,9,40304525312,1.164,9,Tier 1: High Transition Risk,-0.75,Outperforming Peers,57.1,40.3
+HON,Honeywell,Industrials,Industrial Conglomerates,10.99,10.59,7.04,28.62,3,63.65,2023,9,1.32689E+11,1.027,6,Tier 2: Moderate Transition Risk,-3.12,Outperforming Peers,46.3,132.69
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,5.6,9.09,4.91,19.6,0,26.55,2023,9,22078416896,0.898,3,Tier 3: Climate Leader,-2.18,Outperforming Peers,16.7,22.08
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,10.28,13.72,5.34,29.34,0,66.38,2023,9,15495729152,0.949,6,Tier 2: Moderate Transition Risk,2.5,Lagging Peers,26.4,15.5
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,10.49,5.57,6.63,22.69,3,38.82,2023,9,26644783104,1.233,4,Tier 2: Moderate Transition Risk,-2.33,Outperforming Peers,46.6,26.64
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,15.15,4.5,4.81,24.47,3,46.67,2023,9,17309921280,1.01,5,Tier 1: High Transition Risk,1.64,Lagging Peers,54.6,17.31
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,7,11.78,6.52,25.29,2,50.21,2023,9,75748122624,1.112,3,Tier 3: Climate Leader,-0.78,Outperforming Peers,32.9,75.75
+J,Jacobs Solutions,Industrials,Construction & Engineering,5.29,11.46,5.62,22.37,3,33.64,2022,8,18008506368,0.721,7,Tier 3: Climate Leader,-3.43,Outperforming Peers,33,18.01
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,3.28,6.55,5,14.82,1,10.74,2023,9,17132796928,1.153,8,Tier 3: Climate Leader,0,Lagging Peers,19.7,17.13
+JCI,Johnson Controls,Industrials,Building Products,4.49,4.55,5.39,14.43,3,9.85,2023,9,48678182912,1.3,6,Tier 3: Climate Leader,-2.84,Outperforming Peers,35,48.68
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,8.28,7.19,3.49,18.96,2,24.03,2023,9,47851556864,0.921,9,Tier 2: Moderate Transition Risk,-2.24,Outperforming Peers,34.3,47.85
+LDOS,Leidos,Industrials,Diversified Support Services,3.37,9.03,5.25,17.65,2,19.29,2023,9,20855037952,0.704,3,Tier 3: Climate Leader,0.74,Lagging Peers,23.1,20.86
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,7.96,15.11,7.11,30.18,3,69.64,2023,9,1.3656E+11,0.469,6,Tier 3: Climate Leader,-2.2,Outperforming Peers,36.8,136.56
+LNT,Alliant Energy,Utilities,Electric Utilities,8.54,6.55,6.28,21.36,0,33.39,2023,9,15520779264,0.57,2,Tier 2: Moderate Transition Risk,-2.97,Outperforming Peers,20.6,15.52
+LUV,Southwest Airlines,Industrials,Passenger Airlines,11.04,13.69,5.95,30.67,2,71.33,2023,9,17099948032,1.162,6,Tier 2: Moderate Transition Risk,0.63,Lagging Peers,41.3,17.1
+LYB,LyondellBasell,Materials,Specialty Chemicals,13.5,2.1,5.09,20.69,2,30.53,2023,9,30880202752,1.082,1,Tier 2: Moderate Transition Risk,0.68,Lagging Peers,45.7,30.88
+MAS,Masco,Industrials,Building Products,9.73,5.64,6.82,22.19,1,36.81,2023,9,17732730880,1.247,8,Tier 2: Moderate Transition Risk,2.4,Lagging Peers,33.2,17.73
+MLM,Martin Marietta Materials,Materials,Construction Materials,16.68,4.77,8.67,30.12,2,69.4,2023,9,32638973952,0.908,8,Tier 1: High Transition Risk,1.63,Lagging Peers,51,32.64
+MMM,3M,Industrials,Industrial Conglomerates,17.22,13.59,6.54,37.35,5,88.51,2023,9,73377218560,0.995,9,Tier 1: High Transition Risk,3.11,Lagging Peers,70.6,73.38
+MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,13.87,11.05,8.6,33.52,2,79.8,2023,9,8173065216,1.363,3,Tier 2: Moderate Transition Risk,-0.93,Outperforming Peers,48.2,8.17
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,17.09,8.15,5.25,30.49,3,70.7,2023,9,54844665856,1.364,6,Tier 1: High Transition Risk,-2.24,Outperforming Peers,60.6,54.84
+MRO,Marathon Oil,Energy,Oil & Gas Exploration & Production,21.07,9.05,7.6,37.72,2,89.03,2023,9,15304718336,2.169,5,Tier 1: High Transition Risk,0.9,Lagging Peers,67.6,15.3
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,8.18,11.61,5.1,24.89,1,48.54,2023,9,14591575040,0.902,8,Tier 2: Moderate Transition Risk,0.4,Lagging Peers,27.9,14.59
+NEE,NextEra Energy,Utilities,Multi-Utilities,9.38,8.3,5.6,23.27,2,41.38,2023,9,1.74643E+11,0.551,4,Tier 2: Moderate Transition Risk,-2.16,Outperforming Peers,34.2,174.64
+NEM,Newmont,Materials,Gold,7.05,8.24,5.22,20.52,3,29.93,2023,9,60940009472,0.513,6,Tier 3: Climate Leader,0,Lagging Peers,35.3,60.94
+NI,NiSource,Utilities,Multi-Utilities,11.98,9.17,4.87,26.02,3,53.23,2023,9,15419760640,0.504,2,Tier 2: Moderate Transition Risk,0.44,Lagging Peers,45.1,15.42
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,7.79,14.37,5.37,27.53,2,59.19,2023,9,76233113600,0.337,4,Tier 3: Climate Leader,-2.37,Outperforming Peers,29.7,76.23
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,16.8,9.5,5.69,31.97,2,75.48,2023,9,16782821376,1.085,9,Tier 1: High Transition Risk,1.77,Lagging Peers,52.3,16.78
+NSC,Norfolk Southern Railway,Industrials,Rail Transportation,8.02,10.48,5.42,23.92,3,44.15,2023,9,55861764096,1.307,10,Tier 2: Moderate Transition Risk,0.57,Lagging Peers,42.1,55.86
+NUE,Nucor,Materials,Steel,9.3,14.72,8.8,32.82,2,77.92,2023,9,33929832448,1.563,7,Tier 2: Moderate Transition Risk,-0.63,Outperforming Peers,40.3,33.93
+OKE,ONEOK,Energy,Oil & Gas Storage & Transportation,10.83,11.01,3.31,25.15,1,49.57,2023,9,55288446976,1.634,5,Tier 2: Moderate Transition Risk,0.31,Lagging Peers,37.8,55.29
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,24.98,9.7,6.97,41.66,2,93.23,2023,9,47697215488,1.605,2,Tier 1: High Transition Risk,4.81,Lagging Peers,71.9,47.7
+PAYX,Paychex,Industrials,Human Resource & Employment Services,3.21,7.16,6.36,16.73,1,16.37,2023,9,48633491456,0.993,4,Tier 3: Climate Leader,0.21,Lagging Peers,18.5,48.63
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,8.36,10.99,8.3,27.64,3,59.68,2023,9,51368513536,0.901,5,Tier 2: Moderate Transition Risk,0.92,Lagging Peers,40.3,51.37
+PCG,PG&E Corporation,Utilities,Multi-Utilities,9.58,15.38,5.42,30.38,4,70.35,2023,9,52330303488,1.017,4,Tier 2: Moderate Transition Risk,-1.96,Outperforming Peers,49.4,52.33
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,12.48,9.28,5.46,27.23,2,57.89,2023,9,42229178368,0.623,3,Tier 2: Moderate Transition Risk,0.97,Lagging Peers,40.8,42.23
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,9.46,13.78,6.24,29.48,2,66.96,2023,9,77822435328,1.431,6,Tier 2: Moderate Transition Risk,1.68,Lagging Peers,39.8,77.82
+PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,13.96,1.06,3.62,18.64,1,22.83,2023,9,19272724480,0.786,6,Tier 2: Moderate Transition Risk,0.45,Lagging Peers,38.8,19.27
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,5.97,10.01,6.07,22.06,1,36.3,2023,9,15541917696,1.191,5,Tier 3: Climate Leader,-1.81,Outperforming Peers,25.3,15.54
+PNW,Pinnacle West,Utilities,Multi-Utilities,14.72,10.23,5.84,30.79,1,71.78,2023,9,10374980608,0.516,5,Tier 2: Moderate Transition Risk,3.18,Lagging Peers,38.6,10.37
+PPG,PPG Industries,Materials,Specialty Chemicals,10.98,7.7,6.54,25.21,2,49.85,2023,9,29736417280,1.25,6,Tier 2: Moderate Transition Risk,-1.84,Outperforming Peers,41.7,29.74
+PPL,PPL Corporation,Utilities,Electric Utilities,17.08,8.9,5.33,31.32,2,73.57,2023,9,24110428160,0.835,2,Tier 1: High Transition Risk,5.57,Lagging Peers,51.3,24.11
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,20.76,8.82,5.85,35.43,3,84.49,2023,9,53702402048,1.322,7,Tier 1: High Transition Risk,1.43,Lagging Peers,67.7,53.7
+PWR,Quanta Services,Industrials,Construction & Engineering,12.15,15.73,9.04,36.91,2,87.83,2023,9,40356634624,1.009,4,Tier 2: Moderate Transition Risk,3.43,Lagging Peers,42.5,40.36
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,5.37,6.64,5.65,17.67,2,19.34,2023,9,29864515584,1.363,9,Tier 3: Climate Leader,-1.69,Outperforming Peers,31.2,29.86
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,1.76,10.63,6.92,19.31,1,25.54,2023,9,24893739008,0.697,9,Tier 3: Climate Leader,-5.25,Outperforming Peers,13.8,24.89
+RSG,Republic Services,Industrials,Environmental & Facilities Services,11.19,6.02,3.7,20.91,3,31.4,2023,9,64497053696,0.707,1,Tier 2: Moderate Transition Risk,4.18,Lagging Peers,44.8,64.5
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,14.31,9.2,5.85,29.35,2,66.41,2023,9,95620767744,1.168,8,Tier 2: Moderate Transition Risk,1.49,Lagging Peers,47.8,95.62
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,8.08,6.29,5.91,20.28,1,29,2023,9,58923360256,1.528,1,Tier 2: Moderate Transition Risk,-0.85,Outperforming Peers,31.6,58.92
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,9,13.91,7.62,30.53,2,70.84,2023,9,14827014144,0.974,5,Tier 2: Moderate Transition Risk,1.22,Lagging Peers,36,14.83
+SO,Southern Company,Utilities,Electric Utilities,14.68,11,7.3,32.98,2,78.44,2023,9,98390876160,0.509,1,Tier 2: Moderate Transition Risk,3.17,Lagging Peers,44.5,98.39
+SRE,Sempra,Utilities,Multi-Utilities,10.86,7.85,4.88,23.59,2,42.73,2023,9,53152604160,0.759,7,Tier 2: Moderate Transition Risk,-0.68,Outperforming Peers,38.4,53.15
+STLD,Steel Dynamics,Materials,Steel,10.56,14.36,8.06,32.98,1,78.41,2023,9,17666150400,1.327,2,Tier 2: Moderate Transition Risk,0.63,Lagging Peers,35.3,17.67
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,5,12.51,7.8,25.31,2,50.29,2023,9,15857777664,1.236,4,Tier 3: Climate Leader,-2.78,Outperforming Peers,29.6,15.86
+TDG,TransDigm Group,Industrials,Aerospace & Defense,12.01,17.71,9,38.72,2,90.45,2023,9,77178421248,1.41,10,Tier 2: Moderate Transition Risk,1.85,Lagging Peers,44.7,77.18
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,14.23,14.75,4.24,33.21,2,79.06,2023,9,33304543232,2.252,8,Tier 2: Moderate Transition Risk,3.72,Lagging Peers,54.4,33.3
+TT,Trane Technologies,Industrials,Building Products,4.39,5.71,5.11,15.2,2,11.78,2023,9,84535984128,1.212,5,Tier 3: Climate Leader,-2.94,Outperforming Peers,28.3,84.54
+TXT,Textron,Industrials,Aerospace & Defense,10.92,16.08,6.61,33.61,2,80.08,2023,9,16617225216,1.231,4,Tier 2: Moderate Transition Risk,0.76,Lagging Peers,41.4,16.62
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,10.78,12.79,5.04,28.61,2,63.55,2023,9,17309820928,1.434,9,Tier 2: Moderate Transition Risk,0.37,Lagging Peers,42.4,17.31
+UNP,Union Pacific Corporation,Industrials,Rail Transportation,7.3,10.55,5.6,23.45,2,42.06,2023,9,1.54462E+11,1.053,1,Tier 3: Climate Leader,-0.15,Outperforming Peers,33.1,154.46
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,4.17,8.91,5.49,18.57,2,22.59,2023,9,1.10421E+11,0.977,9,Tier 3: Climate Leader,-0.51,Outperforming Peers,26.4,110.42
+URI,United Rentals,Industrials,Trading Companies & Distributors,5.32,6.13,5.42,16.86,1,16.73,2023,9,51007975424,1.681,1,Tier 3: Climate Leader,-1.98,Outperforming Peers,27,51.01
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,20.15,7.42,4.99,32.56,2,77.18,2023,9,43507605504,1.381,5,Tier 1: High Transition Risk,0.82,Lagging Peers,60.8,43.51
+VMC,Vulcan Materials Company,Materials,Construction Materials,13.42,6.81,9.05,29.28,2,66.1,2023,9,32370546688,0.815,6,Tier 2: Moderate Transition Risk,-1.63,Outperforming Peers,43.9,32.37
+VRSK,Verisk,Industrials,Research & Consulting Services,0.05,12.49,4.98,17.53,1,18.83,2023,9,38368903168,0.863,5,Tier 3: Climate Leader,-0.02,Outperforming Peers,11.4,38.37
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,5.36,11.99,5.98,23.33,2,41.6,2023,9,30504617984,1.273,5,Tier 3: Climate Leader,-2.08,Outperforming Peers,30.6,30.5
+WEC,WEC Energy Group,Utilities,Electric Utilities,13.36,8.96,5.13,27.46,1,58.73,2023,9,30387875840,0.435,4,Tier 2: Moderate Transition Risk,1.85,Lagging Peers,35.4,30.39
+WM,Waste Management,Industrials,Environmental & Facilities Services,8.09,5.24,3.32,16.65,2,16.09,2023,9,83601956864,0.753,1,Tier 2: Moderate Transition Risk,1.08,Lagging Peers,32.8,83.6
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,8.72,10.13,2.96,21.82,2,35.38,2023,9,55497883648,1.079,3,Tier 2: Moderate Transition Risk,-1.8,Outperforming Peers,36.1,55.5
+XEL,Xcel Energy,Utilities,Multi-Utilities,12.7,9.26,4.49,26.45,2,54.78,2023,9,35992227840,0.397,2,Tier 2: Moderate Transition Risk,1.16,Lagging Peers,39.9,35.99
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,23.11,10.01,8.48,41.6,3,93.17,2023,9,5.07282E+11,0.878,7,Tier 1: High Transition Risk,3.43,Lagging Peers,69.7,507.28
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,4.27,8.66,5.19,18.13,1,20.92,2023,9,32338771968,1.037,3,Tier 3: Climate Leader,-3.51,Outperforming Peers,20.9,32.34
