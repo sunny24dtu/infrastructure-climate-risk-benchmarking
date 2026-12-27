@@ -28,5 +28,5 @@ Using Python for data auditing, peer-relative risk modeling, and composite scori
 ## 📂 Repository Structure
 * kpmg_ica_esg_analysis.ipynb — Python notebook for data cleaning, feature engineering, peer benchmarking, and priority scoring.
 * kpmg_ica_esg_cleaned.csv — Processed dataset exported from Python for Power BI modeling.
-* dashboard.pbix — Interactive Power BI Desktop dashboard file.
+* climate transaction risk benchmarking.pbix — Interactive Power BI Desktop dashboard file.
 * image(7)(1).png — Full-screen visual snapshot of the Power BI report.
